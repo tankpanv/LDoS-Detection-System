@@ -1,0 +1,39 @@
+# --- 大体积 / 生成产物（勿提交）---
+admin-frontend/node_modules/
+admin-frontend/logs/
+admin-frontend/dist/
+
+# 后端运行时数据（告警截图、曲线图、JSONL 日志体量大）
+ldosdetection-backend/data/plots/
+ldosdetection-backend/data/alarms/
+ldosdetection-backend/data/logs/
+
+# 后端进程日志（本地 dev-stack）
+ldosdetection-backend/logs/
+
+# 合成 PCAP 缓存（可本地再生成）
+ldosdetection-backend/data/testcases/*.pcap
+ldosdetection-backend/data/testcases/*.pcapng
+
+# Python
+ldosdetection-backend/.venv/
+**/__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# 环境变量（含密钥）
+.env
+ldosdetection-backend/.env
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+
+# 前端（子目录已有规则，根目录再显式一遍无妨）
+**/npm-debug.log*
+**/yarn-error.log*

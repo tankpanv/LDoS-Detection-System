@@ -1,0 +1,22 @@
+{"pcap_path": "data/testcases/normal_constant.pcap", "label": "normal", "title": "[synthetic-benchmark-v2] normal baseline #1", "description": "Stable normal traffic baseline for false-positive control."}
+{"pcap_path": "data/testcases/normal_constant.pcap", "label": "normal", "title": "[synthetic-benchmark-v2] normal baseline #2", "description": "Stable normal traffic baseline for false-positive control."}
+{"pcap_path": "data/testcases/normal_constant.pcap", "label": "normal", "title": "[synthetic-benchmark-v2] normal baseline #3", "description": "Stable normal traffic baseline for false-positive control."}
+{"pcap_path": "data/testcases/normal_constant.pcap", "label": "normal", "title": "[synthetic-benchmark-v2] normal baseline #4", "description": "Stable normal traffic baseline for false-positive control."}
+{"pcap_path": "data/testcases/normal_constant.pcap", "label": "normal", "title": "[synthetic-benchmark-v2] normal baseline #5", "description": "Stable normal traffic baseline for false-positive control."}
+{"pcap_path": "data/testcases/normal_constant.pcap", "label": "normal", "title": "[synthetic-benchmark-v2] normal baseline #6", "description": "Stable normal traffic baseline for false-positive control."}
+{"pcap_path": "data/testcases/normal_constant.pcap", "label": "normal", "title": "[synthetic-benchmark-v2] normal baseline #7", "description": "Stable normal traffic baseline for false-positive control."}
+{"pcap_path": "data/testcases/normal_constant.pcap", "label": "normal", "title": "[synthetic-benchmark-v2] normal baseline #8", "description": "Stable normal traffic baseline for false-positive control."}
+{"pcap_path": "data/testcases/normal_constant.pcap", "label": "normal", "title": "[synthetic-benchmark-v2] normal baseline #9", "description": "Stable normal traffic baseline for false-positive control."}
+{"pcap_path": "data/testcases/normal_constant.pcap", "label": "normal", "title": "[synthetic-benchmark-v2] normal baseline #10", "description": "Stable normal traffic baseline for false-positive control."}
+{"pcap_path": "data/testcases/attack_periodic_bursts.pcap", "label": "attack", "title": "[synthetic-benchmark-v2] periodic bursts #1", "description": "Classic low-rate periodic burst attack pattern."}
+{"pcap_path": "data/testcases/attack_periodic_bursts.pcap", "label": "attack", "title": "[synthetic-benchmark-v2] periodic bursts #2", "description": "Classic low-rate periodic burst attack pattern."}
+{"pcap_path": "data/testcases/attack_periodic_bursts.pcap", "label": "attack", "title": "[synthetic-benchmark-v2] periodic bursts #3", "description": "Classic low-rate periodic burst attack pattern."}
+{"pcap_path": "data/testcases/attack_high_iat_variance.pcap", "label": "attack", "title": "[synthetic-benchmark-v2] high iat variance #1", "description": "High inter-arrival variance attack-like pattern."}
+{"pcap_path": "data/testcases/attack_high_iat_variance.pcap", "label": "attack", "title": "[synthetic-benchmark-v2] high iat variance #2", "description": "High inter-arrival variance attack-like pattern."}
+{"pcap_path": "data/testcases/attack_high_iat_variance.pcap", "label": "attack", "title": "[synthetic-benchmark-v2] high iat variance #3", "description": "High inter-arrival variance attack-like pattern."}
+{"pcap_path": "data/testcases/attack_high_len_cv.pcap", "label": "attack", "title": "[synthetic-benchmark-v2] high len cv #1", "description": "Large packet-length variability attack-like pattern."}
+{"pcap_path": "data/testcases/attack_high_len_cv.pcap", "label": "attack", "title": "[synthetic-benchmark-v2] high len cv #2", "description": "Large packet-length variability attack-like pattern."}
+{"pcap_path": "data/testcases/mixed_normal_then_attack.pcap", "label": "attack", "title": "[synthetic-benchmark-v2] mixed phase #1", "description": "Traffic transitions from normal to attack phase."}
+{"pcap_path": "data/testcases/mixed_normal_then_attack.pcap", "label": "attack", "title": "[synthetic-benchmark-v2] mixed phase #2", "description": "Traffic transitions from normal to attack phase."}
+{"pcap_path": "data/testcases/attack_with_background_flow.pcap", "label": "attack", "title": "[synthetic-benchmark-v2] with background flow #1", "description": "Attack mixed with benign background traffic."}
+{"pcap_path": "data/testcases/edge_too_few_packets.pcap", "label": "attack", "title": "[synthetic-benchmark-v2] truncated attack fragment #1", "description": "Very short attack fragment; included as hard case for recall stress."}

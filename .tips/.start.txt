@@ -1,0 +1,22 @@
+已经有了psql
+数据库 先创建USER ldosdetection WITH PASSWORD 'ldosdetectionIIAA316'; DATABASE ldosdetection; 作为当前项目数据集
+host 192.168.1.114
+已经有了redisREDIS_HOST=192.168.1.114
+REDIS_PORT=6379
+REDIS_PASSWORD=redis123456
+REDIS_DB=0
+REDIS_POOL_SIZE=10
+REDIS_MIN_IDLE_CONNS=5
+
+你要使用context7 mcp 获取最新的文档，https://ui.shadcn.com/docs/installation/vite shadcn/ui viotet 主题 创建vite 前端在 ldosdetection-frontend 目录 实现 （前端端口设置固定为3034）
+
+ldosdetection-backend
+后端目录下创建python -m venv .venv 使用.venv 环境
+你要使用context7 mcp 获取最新的文档 搭建FastAPI 后端服务
+Python 作为主要开发语言
+上面创建的postgres ldosdetection 作为数据库
+FastAPI 作为后端服务框架
+
+后端端口为8034
+
+
